@@ -1,0 +1,6 @@
+interface:
+  display_name: "Figma 广告图文排版"
+  short_description: "根据广告 Brief 和产品场景图在 Figma 内排版、适配多尺寸并检查成稿"
+  default_prompt: "使用 $figma-ad-layout，根据这个 Brief 和画布里的产品图，在同一 Figma 文件里完成第一组 1080×1080 和 1080×1920 的可编辑广告图。"
+policy:
+  allow_implicit_invocation: true
